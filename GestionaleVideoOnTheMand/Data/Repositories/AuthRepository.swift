@@ -59,7 +59,7 @@ final class AuthRepository: AuthRepositoryProtocol {
     
 }
 
-class AuthRepositoryMock: AuthRepositoryProtocol {
+final class AuthRepositoryMock: AuthRepositoryProtocol {
     func restorePassword(email: String) async throws {
         
     }
