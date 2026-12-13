@@ -10,7 +10,7 @@ import Services
 import AppKit
 import ElechimCore
 
-final class UploadMovieUseCase {
+final class UploadMovieUseCase: Sendable {
     private let storageRepo: StorageReposotoryProtocol
     
     init(storageRepo: StorageReposotoryProtocol) {
