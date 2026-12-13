@@ -10,6 +10,8 @@
 		C402DBDC2F77430100DC29E5 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = C402DBDB2F77430100DC29E5 /* Localizable.xcstrings */; };
 		C4169F5B2F1BF82700BE22B0 /* LoadFilmViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4169F5A2F1BF82700BE22B0 /* LoadFilmViewModel.swift */; };
 		C4169F5D2F1C002A00BE22B0 /* StepView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4169F5C2F1C002A00BE22B0 /* StepView.swift */; };
+		C42BF01830CEF3F200014B4B /* Services in Frameworks */ = {isa = PBXBuildFile; productRef = C42BF01730CEF3F200014B4B /* Services */; };
+		C42BF01B30CEF41C00014B4B /* ElechimCore in Frameworks */ = {isa = PBXBuildFile; productRef = C42BF01A30CEF41C00014B4B /* ElechimCore */; };
 		C44112F42F01ADD30070B973 /* CachedAsyncImage in Frameworks */ = {isa = PBXBuildFile; productRef = C44112F32F01ADD30070B973 /* CachedAsyncImage */; };
 		C443CD9F2A7BCE2100ED417F /* CustomButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = C443CD9E2A7BCE2100ED417F /* CustomButton.swift */; };
 		C448E69E2A75B55E00A18EBE /* FilmView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C448E69D2A75B55E00A18EBE /* FilmView.swift */; };
@@ -154,8 +156,10 @@
 				C44112F42F01ADD30070B973 /* CachedAsyncImage in Frameworks */,
 				C4BE732E2A757C8800175BF3 /* GRPC in Frameworks */,
 				C4BE73302A757C8800175BF3 /* protoc-gen-grpc-swift in Frameworks */,
+				C42BF01B30CEF41C00014B4B /* ElechimCore in Frameworks */,
 				C4EC62043031D11200E1A12D /* FirebaseCrashlytics in Frameworks */,
 				C4880F1428B2A1230091B7C4 /* GoogleSignInSwift in Frameworks */,
+				C42BF01830CEF3F200014B4B /* Services in Frameworks */,
 				C4DBD0A12F76E3A600E3A784 /* ElechimCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -507,6 +511,8 @@
 				C4DBD0A02F76E3A600E3A784 /* ElechimCore */,
 				C48424542F9B5EA500E138C6 /* FirebaseMessaging */,
 				C4EC62033031D11200E1A12D /* FirebaseCrashlytics */,
+				C42BF01730CEF3F200014B4B /* Services */,
+				C42BF01A30CEF41C00014B4B /* ElechimCore */,
 			);
 			productName = GestionaleVideoOnTheMand;
 			productReference = C4C7A7CE28A528EB001CB803 /* GestionaleVideoOnTheMand.app */;
@@ -542,8 +548,8 @@
 				C4880F1028B2A1220091B7C4 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
 				C4BE732A2A757C8800175BF3 /* XCRemoteSwiftPackageReference "grpc-swift" */,
 				C44112F22F01ADD30070B973 /* XCLocalSwiftPackageReference "../CachedAsyncImage" */,
-				C4C10B8B2F0705D80086A376 /* XCLocalSwiftPackageReference "../Services" */,
-				C4DBD09F2F76E3A600E3A784 /* XCLocalSwiftPackageReference "../ElechimCore" */,
+				C42BF01630CEF3F200014B4B /* XCRemoteSwiftPackageReference "ServicesVideoOnTheMand" */,
+				C42BF01930CEF41C00014B4B /* XCRemoteSwiftPackageReference "ElechimCore" */,
 			);
 			productRefGroup = C4C7A7CF28A528EB001CB803 /* Products */;
 			projectDirPath = "";
@@ -805,7 +811,7 @@
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 			};
 			name = Debug;
 		};
@@ -839,7 +845,7 @@
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 			};
 			name = Release;
 		};
@@ -871,17 +877,25 @@
 			isa = XCLocalSwiftPackageReference;
 			relativePath = ../CachedAsyncImage;
 		};
-		C4C10B8B2F0705D80086A376 /* XCLocalSwiftPackageReference "../Services" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../Services;
-		};
-		C4DBD09F2F76E3A600E3A784 /* XCLocalSwiftPackageReference "../ElechimCore" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../ElechimCore;
-		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCRemoteSwiftPackageReference section */
+		C42BF01630CEF3F200014B4B /* XCRemoteSwiftPackageReference "ServicesVideoOnTheMand" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "git@github.com:Elechim01/ServicesVideoOnTheMand.git";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+		C42BF01930CEF41C00014B4B /* XCRemoteSwiftPackageReference "ElechimCore" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "git@github.com:Elechim01/ElechimCore.git";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
 		C4880F1028B2A1220091B7C4 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
@@ -909,6 +923,16 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		C42BF01730CEF3F200014B4B /* Services */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C42BF01630CEF3F200014B4B /* XCRemoteSwiftPackageReference "ServicesVideoOnTheMand" */;
+			productName = Services;
+		};
+		C42BF01A30CEF41C00014B4B /* ElechimCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C42BF01930CEF41C00014B4B /* XCRemoteSwiftPackageReference "ElechimCore" */;
+			productName = ElechimCore;
+		};
 		C44112F32F01ADD30070B973 /* CachedAsyncImage */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = CachedAsyncImage;

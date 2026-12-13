@@ -126,7 +126,7 @@ class HomeViewModel: ObservableObject {
     
     
     private func showError(from error: Error) {
-        ErrorReporter.shared.report(error, category: .VM)
+        CrashlyticsErrorReporter.shared.report(error, category: .VM)
         Utils.showError(alertMessage: &alertMessage, showAlert: &showAlert, from: error)
     }
     
