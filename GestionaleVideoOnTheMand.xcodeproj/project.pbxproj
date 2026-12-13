@@ -52,7 +52,6 @@
 		C4B9FC442F7177F100671331 /* UploadItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B9FC432F7177F100671331 /* UploadItem.swift */; };
 		C4BE732E2A757C8800175BF3 /* GRPC in Frameworks */ = {isa = PBXBuildFile; productRef = C4BE732D2A757C8800175BF3 /* GRPC */; };
 		C4BE73302A757C8800175BF3 /* protoc-gen-grpc-swift in Frameworks */ = {isa = PBXBuildFile; productRef = C4BE732F2A757C8800175BF3 /* protoc-gen-grpc-swift */; };
-		C4C10B8D2F0705D80086A376 /* Services in Frameworks */ = {isa = PBXBuildFile; productRef = C4C10B8C2F0705D80086A376 /* Services */; };
 		C4C10B912F0D86AC0086A376 /* SimpleButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4C10B902F0D86AC0086A376 /* SimpleButton.swift */; };
 		C4C7A7D228A528EB001CB803 /* GestionaleVideoOnTheMandApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4C7A7D128A528EB001CB803 /* GestionaleVideoOnTheMandApp.swift */; };
 		C4C7A7D428A528EB001CB803 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4C7A7D328A528EB001CB803 /* ContentView.swift */; };
@@ -69,7 +68,6 @@
 		C4DBD0972F768AFC00E3A784 /* Coordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4DBD0962F768AFC00E3A784 /* Coordinator.swift */; };
 		C4DBD0992F76A4F400E3A784 /* RegistrationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4DBD0982F76A4F400E3A784 /* RegistrationViewModel.swift */; };
 		C4DBD09B2F76C30200E3A784 /* RegistrationUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4DBD09A2F76C30200E3A784 /* RegistrationUseCase.swift */; };
-		C4DBD0A12F76E3A600E3A784 /* ElechimCore in Frameworks */ = {isa = PBXBuildFile; productRef = C4DBD0A02F76E3A600E3A784 /* ElechimCore */; };
 		C4EC62043031D11200E1A12D /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = C4EC62033031D11200E1A12D /* FirebaseCrashlytics */; };
 		C4F1FD1F2A730315000443AE /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C433B0682A72ADC700A0CA1E /* HomeView.swift */; };
 		C4FD38812FA1167400DA3F3C /* GetRememberedCredentialsUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4FD38802FA1167400DA3F3C /* GetRememberedCredentialsUseCase.swift */; };
@@ -152,7 +150,6 @@
 				C48424552F9B5EA500E138C6 /* FirebaseMessaging in Frameworks */,
 				C4C7A7EA28A5A09E001CB803 /* FirebaseAuth in Frameworks */,
 				C4880F1228B2A1230091B7C4 /* GoogleSignIn in Frameworks */,
-				C4C10B8D2F0705D80086A376 /* Services in Frameworks */,
 				C44112F42F01ADD30070B973 /* CachedAsyncImage in Frameworks */,
 				C4BE732E2A757C8800175BF3 /* GRPC in Frameworks */,
 				C4BE73302A757C8800175BF3 /* protoc-gen-grpc-swift in Frameworks */,
@@ -160,7 +157,6 @@
 				C4EC62043031D11200E1A12D /* FirebaseCrashlytics in Frameworks */,
 				C4880F1428B2A1230091B7C4 /* GoogleSignInSwift in Frameworks */,
 				C42BF01830CEF3F200014B4B /* Services in Frameworks */,
-				C4DBD0A12F76E3A600E3A784 /* ElechimCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -507,8 +503,6 @@
 				C4BE732D2A757C8800175BF3 /* GRPC */,
 				C4BE732F2A757C8800175BF3 /* protoc-gen-grpc-swift */,
 				C44112F32F01ADD30070B973 /* CachedAsyncImage */,
-				C4C10B8C2F0705D80086A376 /* Services */,
-				C4DBD0A02F76E3A600E3A784 /* ElechimCore */,
 				C48424542F9B5EA500E138C6 /* FirebaseMessaging */,
 				C4EC62033031D11200E1A12D /* FirebaseCrashlytics */,
 				C42BF01730CEF3F200014B4B /* Services */,
@@ -788,7 +782,7 @@
 				CODE_SIGN_ENTITLEMENTS = GestionaleVideoOnTheMand/GestionaleVideoOnTheMand.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 9;
+				CURRENT_PROJECT_VERSION = 10;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_ASSET_PATHS = "\"GestionaleVideoOnTheMand/Preview Content\"";
 				DEVELOPMENT_TEAM = G7DSPSWXXC;
@@ -823,7 +817,7 @@
 				CODE_SIGN_ENTITLEMENTS = GestionaleVideoOnTheMand/GestionaleVideoOnTheMand.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 9;
+				CURRENT_PROJECT_VERSION = 10;
 				DEVELOPMENT_ASSET_PATHS = "\"GestionaleVideoOnTheMand/Preview Content\"";
 				DEVELOPMENT_TEAM = G7DSPSWXXC;
 				ENABLE_HARDENED_RUNTIME = YES;
@@ -916,7 +910,7 @@
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
 			requirement = {
-				kind = upToNextMajorVersion;
+				kind = upToNextMinorVersion;
 				minimumVersion = 10.26.0;
 			};
 		};
@@ -962,18 +956,10 @@
 			package = C4BE732A2A757C8800175BF3 /* XCRemoteSwiftPackageReference "grpc-swift" */;
 			productName = "protoc-gen-grpc-swift";
 		};
-		C4C10B8C2F0705D80086A376 /* Services */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = Services;
-		};
 		C4C7A7E928A5A09E001CB803 /* FirebaseAuth */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = C4C7A7E428A5A09E001CB803 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseAuth;
-		};
-		C4DBD0A02F76E3A600E3A784 /* ElechimCore */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = ElechimCore;
 		};
 		C4EC62033031D11200E1A12D /* FirebaseCrashlytics */ = {
 			isa = XCSwiftPackageProductDependency;
